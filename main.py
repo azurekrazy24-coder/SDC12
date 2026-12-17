@@ -1,4 +1,5 @@
 def tambah(a, b):
+    """Menjumlahkan dua angka."""
     return a + b
 
 
